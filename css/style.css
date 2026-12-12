@@ -1,0 +1,6 @@
+section { margin-bottom: 60px; }
+.section-title { border-left: 5px solid #007bff; padding-left: 12px; margin-bottom: 20px; }
+.carousel-item img { height: 480px; object-fit: cover; }
+.symbols span { display: block; font-size: 2rem; }
+.symbols code { font-size: .8rem; }
+.btn { margin-bottom: 6px; }

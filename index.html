@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Instant – Bootstrap 4.6 Components</title>
+  <!-- in class the files were downloaded into css/ and js/; here the same versions are loaded from a CDN -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <a class="navbar-brand" href="index.html">Instant</a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
+      aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ml-auto">
+        <li class="nav-item active"><a class="nav-link" href="#">Home <span class="sr-only">(current)</span></a></li>
+        <li class="nav-item"><a class="nav-link" href="#alerts">Alerts</a></li>
+        <li class="nav-item"><a class="nav-link" href="#buttons">Buttons</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Components</a>
+          <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+            <a class="dropdown-item" href="#badges">Badges</a>
+            <a class="dropdown-item" href="#cards">Cards</a>
+            <div class="dropdown-divider"></div>
+            <a class="dropdown-item" href="#symbols">HTML symbols</a>
+          </div>
+        </li>
+        <li class="nav-item"><a class="nav-link disabled" href="#" tabindex="-1" aria-disabled="true">Disabled</a></li>
+      </ul>
+      <form class="form-inline my-2 my-lg-0 ml-lg-3">
+        <input class="form-control mr-sm-2" type="search" placeholder="Search" aria-label="Search">
+        <button class="btn btn-outline-success my-2 my-sm-0" type="submit">Search</button>
+      </form>
+    </div>
+  </nav>
+
+  <!-- ================= CAROUSEL WITH CAPTIONS ================= -->
+  <div id="carouselExampleCaptions" class="carousel slide" data-ride="carousel">
+    <ol class="carousel-indicators">
+      <li data-target="#carouselExampleCaptions" data-slide-to="0" class="active"></li>
+      <li data-target="#carouselExampleCaptions" data-slide-to="1"></li>
+      <li data-target="#carouselExampleCaptions" data-slide-to="2"></li>
+    </ol>
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="https://mdbcdn.b-cdn.net/img/new/slides/041.webp" class="d-block w-100" alt="slide 1">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>First slide label</h5>
+          <p>Some representative placeholder content for the first slide.</p>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="https://mdbcdn.b-cdn.net/img/new/slides/042.webp" class="d-block w-100" alt="slide 2">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>Second slide label</h5>
+          <p>Some representative placeholder content for the second slide.</p>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="https://mdbcdn.b-cdn.net/img/new/slides/043.webp" class="d-block w-100" alt="slide 3">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>Third slide label</h5>
+          <p>Some representative placeholder content for the third slide.</p>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-target="#carouselExampleCaptions" data-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span><span class="sr-only">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-target="#carouselExampleCaptions" data-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span><span class="sr-only">Next</span>
+    </button>
+  </div>
+
+  <div class="container py-5">
+
+    <!-- ================= ALERTS ================= -->
+    <section id="alerts">
+      <h2 class="section-title">Alerts</h2>
+      <div class="alert alert-primary" role="alert">A simple primary alert with <a href="#" class="alert-link">an example link</a>. Give it a click if you like.</div>
+      <div class="alert alert-secondary" role="alert">A simple secondary alert with <a href="#" class="alert-link">an example link</a>.</div>
+      <div class="alert alert-success" role="alert">A simple success alert with <a href="#" class="alert-link">an example link</a>.</div>
+      <div class="alert alert-danger" role="alert">A simple danger alert with <a href="#" class="alert-link">an example link</a>.</div>
+      <div class="alert alert-warning" role="alert">A simple warning alert with <a href="#" class="alert-link">an example link</a>.</div>
+      <div class="alert alert-info" role="alert">A simple info alert with <a href="#" class="alert-link">an example link</a>.</div>
+
+      <!-- dismissible alert: needs jQuery + bootstrap.js, the × is the &times; entity -->
+      <div class="alert alert-warning alert-dismissible fade show" role="alert">
+        <strong>Holy guacamole!</strong> You should check in on some of those fields below.
+        <button type="button" class="close" data-dismiss="alert" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+      </div>
+      <div class="alert alert-danger alert-dismissible fade show" role="alert">
+        <strong>Error!</strong> Click the &times; to close me.
+        <button type="button" class="close" data-dismiss="alert" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+      </div>
+    </section>
+
+    <!-- ================= HTML SYMBOLS ================= -->
+    <section id="symbols">
+      <h2 class="section-title">HTML symbols (entities)</h2>
+      <div class="row text-center symbols">
+        <div class="col-4 col-md-2"><span>&times;</span><code>&amp;times;</code></div>
+        <div class="col-4 col-md-2"><span>&copy;</span><code>&amp;copy;</code></div>
+        <div class="col-4 col-md-2"><span>&reg;</span><code>&amp;reg;</code></div>
+        <div class="col-4 col-md-2"><span>&trade;</span><code>&amp;trade;</code></div>
+        <div class="col-4 col-md-2"><span>&euro;</span><code>&amp;euro;</code></div>
+        <div class="col-4 col-md-2"><span>&larr;</span><code>&amp;larr;</code></div>
+        <div class="col-4 col-md-2"><span>&uarr;</span><code>&amp;uarr;</code></div>
+        <div class="col-4 col-md-2"><span>&rarr;</span><code>&amp;rarr;</code></div>
+        <div class="col-4 col-md-2"><span>&forall;</span><code>&amp;forall;</code></div>
+        <div class="col-4 col-md-2"><span>&exist;</span><code>&amp;exist;</code></div>
+        <div class="col-4 col-md-2"><span>&empty;</span><code>&amp;empty;</code></div>
+        <div class="col-4 col-md-2"><span>&isin;</span><code>&amp;isin;</code></div>
+      </div>
+      <p class="text-muted small mt-2">More at w3schools.com/html/html_symbols.asp</p>
+    </section>
+
+    <!-- ================= BADGES ================= -->
+    <section id="badges">
+      <h2 class="section-title">Badges</h2>
+      <h2>Example heading <span class="badge badge-secondary">New</span></h2>
+      <h3>Example heading <span class="badge badge-secondary">New</span></h3>
+      <h4>Example heading <span class="badge badge-secondary">New</span></h4>
+      <h5>Example heading <span class="badge badge-secondary">New</span></h5>
+      <h6>Example heading <span class="badge badge-secondary">New</span></h6>
+      <button type="button" class="btn btn-primary my-2">Notifications <span class="badge badge-light">4</span></button>
+      <p>
+        <span class="badge badge-primary">Primary</span>
+        <span class="badge badge-secondary">Secondary</span>
+        <span class="badge badge-success">Success</span>
+        <span class="badge badge-danger">Danger</span>
+        <span class="badge badge-warning">Warning</span>
+        <span class="badge badge-info">Info</span>
+        <span class="badge badge-light">Light</span>
+        <span class="badge badge-dark">Dark</span>
+      </p>
+      <p>
+        <span class="badge badge-pill badge-primary">Pill</span>
+        <span class="badge badge-pill badge-success">Pill</span>
+        <a href="#" class="badge badge-danger">Link badge</a>
+      </p>
+    </section>
+
+    <!-- ================= BUTTONS ================= -->
+    <section id="buttons">
+      <h2 class="section-title">Buttons</h2>
+      <div class="mb-2">
+        <button type="button" class="btn btn-primary">Primary</button>
+        <button type="button" class="btn btn-secondary">Secondary</button>
+        <button type="button" class="btn btn-success">Success</button>
+        <button type="button" class="btn btn-danger">Danger</button>
+        <button type="button" class="btn btn-warning">Warning</button>
+        <button type="button" class="btn btn-info">Info</button>
+        <button type="button" class="btn btn-light">Light</button>
+        <button type="button" class="btn btn-dark">Dark</button>
+        <button type="button" class="btn btn-link">Link</button>
+      </div>
+      <h6 class="mt-3">Button tags – a, button and input</h6>
+      <div class="mb-2">
+        <a class="btn btn-primary" href="#" role="button">Link</a>
+        <button class="btn btn-primary" type="submit">Button</button>
+        <input class="btn btn-primary" type="button" value="Input">
+        <input class="btn btn-primary" type="submit" value="Submit">
+        <input class="btn btn-primary" type="reset" value="Reset">
+      </div>
+      <h6 class="mt-3">Outline buttons</h6>
+      <div class="mb-2">
+        <button type="button" class="btn btn-outline-primary">Primary</button>
+        <button type="button" class="btn btn-outline-secondary">Secondary</button>
+        <button type="button" class="btn btn-outline-success">Success</button>
+        <button type="button" class="btn btn-outline-danger">Danger</button>
+        <button type="button" class="btn btn-outline-warning">Warning</button>
+        <button type="button" class="btn btn-outline-info">Info</button>
+        <button type="button" class="btn btn-outline-dark">Dark</button>
+      </div>
+      <h6 class="mt-3">Sizes, block, active & disabled</h6>
+      <div class="mb-2">
+        <button type="button" class="btn btn-primary btn-lg">Large button</button>
+        <button type="button" class="btn btn-secondary btn-lg">Large button</button>
+        <button type="button" class="btn btn-primary btn-sm">Small button</button>
+        <button type="button" class="btn btn-secondary btn-sm">Small button</button>
+      </div>
+      <button type="button" class="btn btn-primary btn-lg btn-block">Block level button</button>
+      <button type="button" class="btn btn-secondary btn-lg btn-block">Block level button</button>
+      <div class="mt-2">
+        <a href="#" class="btn btn-primary btn-lg active" role="button" aria-pressed="true">Primary link (active)</a>
+        <button type="button" class="btn btn-lg btn-secondary" disabled>Button (disabled)</button>
+      </div>
+    </section>
+
+    <!-- ================= CARDS ================= -->
+    <section id="cards">
+      <h2 class="section-title">Cards</h2>
+      <!-- cards inside the grid: container > row > col-md-4 > card -->
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <div class="card h-100">
+            <img src="https://mdbcdn.b-cdn.net/img/new/standard/nature/184.webp" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">Card title</h5>
+              <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+              <a href="#" class="btn btn-primary">Go somewhere</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card h-100">
+            <img src="https://mdbcdn.b-cdn.net/img/new/standard/nature/185.webp" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">Card title</h5>
+              <h6 class="card-subtitle mb-2 text-muted">Card subtitle</h6>
+              <p class="card-text">Subtitles are used by adding a .card-subtitle to an &lt;h*&gt; tag.</p>
+              <a href="#" class="card-link">Card link</a>
+              <a href="#" class="card-link">Another link</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card h-100">
+            <img src="https://mdbcdn.b-cdn.net/img/new/standard/nature/186.webp" class="card-img-top" alt="...">
+            <ul class="list-group list-group-flush">
+              <li class="list-group-item">An item</li>
+              <li class="list-group-item">A second item</li>
+              <li class="list-group-item">A third item</li>
+            </ul>
+            <div class="card-footer text-muted">Card footer</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card mb-4">
+        <div class="card-header">Quote</div>
+        <div class="card-body">
+          <blockquote class="blockquote mb-0">
+            <p>A well-known quote, contained in a blockquote element.</p>
+            <footer class="blockquote-footer">Someone famous in <cite title="Source Title">Source Title</cite></footer>
+          </blockquote>
+        </div>
+      </div>
+
+      <!-- horizontal card: row no-gutters inside the card -->
+      <div class="card mb-3" style="max-width: 540px;">
+        <div class="row no-gutters">
+          <div class="col-md-4">
+            <img src="https://mdbcdn.b-cdn.net/img/new/standard/nature/187.webp" class="card-img h-100" style="object-fit:cover" alt="...">
+          </div>
+          <div class="col-md-8">
+            <div class="card-body">
+              <h5 class="card-title">Card title</h5>
+              <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content.</p>
+              <p class="card-text"><small class="text-muted">Last updated 3 mins ago</small></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <footer class="bg-dark text-white-50 text-center py-3">&copy; Instant – Bootstrap components practice</footer>
+
+  <!-- order matters: jQuery → Popper → Bootstrap -->
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.min.js"></script>
+</body>
+</html>
